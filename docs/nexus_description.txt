@@ -1,6 +1,6 @@
 [b]Download:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]GitHub Releases[/url] or [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url] → [font=Courier New]BlockBreach-1.0.1.zip[/font] → run [font=Courier New]BlockBreach.exe[/font].
 
-**Minecraft Java runs alongside Ready or Not, and its blocks, mobs and explosions appear inside Ready or Not's picture** — at the right depth, under the HUD, lit to match the scene. Build cover in the middle of a raid, set zombies on the suspects, blow a wall with TNT.
+[b]Minecraft Java runs alongside Ready or Not, and its blocks, mobs and explosions appear inside Ready or Not's picture[/b] — at the right depth, under the HUD, lit to match the scene. Build cover in the middle of a raid, set zombies on the suspects, blow a wall with TNT.
 
 [size=4][b][color=#c0473a]What it does[/color][/b][/size]
 [list]

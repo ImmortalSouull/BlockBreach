@@ -8,7 +8,7 @@
 </p>
 <!-- header:end -->
 
-**Download:** [Releases](https://github.com/ImmortalSouull/BlockBreach/releases) → `BlockBreach-1.0.0.zip` → run `BlockBreach.exe`.
+**Download:** [Releases](https://github.com/ImmortalSouull/BlockBreach/releases) → `BlockBreach-1.0.1.zip` → run `BlockBreach.exe`.
 **English** · [Русский](README.ru.md) · [Polski](README.pl.md)
 
 **Minecraft Java runs alongside Ready or Not, and its blocks, mobs and explosions appear inside Ready or Not's
@@ -66,6 +66,8 @@ grass block, fireworks.
 ## Settings
 BlockBreach → **SETTINGS**: Minecraft's render resolution (75 % by default: more FPS, looks the same for pixel
 blocks), whether mobs hunt you, whether your squad fights mobs. Applied the next time Ready or Not starts.
+
+**Crash reports:** after you play, the launcher checks whether the game or Minecraft crashed and sends the author a short report (error text and call stack, no personal data). SETTINGS → "Send crash reports" turns it off.
 
 ## Uninstall
 BlockBreach → **INSTALL → UNINSTALL** (or Windows *Apps & features → BlockBreach*). Everything goes, the backed-up

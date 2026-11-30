@@ -1,4 +1,4 @@
-[b]Download:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]Releases[/url] → [font=Courier New]BlockBreach-1.0.0.zip[/font] → run [font=Courier New]BlockBreach.exe[/font].
+[b]Download:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]Releases[/url] → [font=Courier New]BlockBreach-1.0.1.zip[/font] → run [font=Courier New]BlockBreach.exe[/font].
 
 **Minecraft Java runs alongside Ready or Not, and its blocks, mobs and explosions appear inside Ready or Not's picture** — at the right depth, under the HUD, lit to match the scene. Build cover in the middle of a raid, set zombies on the suspects, blow a wall with TNT.
 
@@ -47,6 +47,8 @@ Hotbar: zombie egg, diamond sword, crossbow (+ fireworks in the off hand), bow, 
 [size=4][b][color=#c0473a]Settings[/color][/b][/size]
 BlockBreach → [b]SETTINGS[/b]: Minecraft's render resolution (75 % by default: more FPS, looks the same for pixel blocks), whether mobs hunt you, whether your squad fights mobs. Applied the next time Ready or Not starts.
 
+[b]Crash reports:[/b] after you play, the launcher checks whether the game or Minecraft crashed and sends the author a short report (error text and call stack, no personal data). SETTINGS → "Send crash reports" turns it off.
+
 [size=4][b][color=#c0473a]Uninstall[/color][/b][/size]
 BlockBreach → [b]INSTALL → UNINSTALL[/b] (or Windows [i]Apps & features → BlockBreach[/i]). Everything goes, the backed-up files go back, the Minecraft profile is removed; your Minecraft world is kept if you ask it to.
 
@@ -75,7 +77,7 @@ BlockBreach → [b]INSTALL → UNINSTALL[/b] (or Windows [i]Apps & features → 
 [spoiler=Русский]
 [b]Minecraft Java работает рядом с Ready or Not, и его блоки, мобы и взрывы появляются прямо в кадре Ready or Not[/b] — на правильной глубине, под интерфейсом, с подстроенным под сцену светом. Стройте укрытия посреди штурма, натравливайте зомби на подозреваемых, взрывайте стену динамитом.
 
-[b]Скачать:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]Releases[/url] → [font=Courier New]BlockBreach-1.0.0.zip[/font] → запустите [font=Courier New]BlockBreach.exe[/font].
+[b]Скачать:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]Releases[/url] → [font=Courier New]BlockBreach-1.0.1.zip[/font] → запустите [font=Courier New]BlockBreach.exe[/font].
 
 [size=4][b][color=#c0473a]Возможности[/color][/b][/size]
 [list]
@@ -122,6 +124,8 @@ Windows SmartScreen может предупредить о неизвестно�
 [size=4][b][color=#c0473a]Настройки[/color][/b][/size]
 BlockBreach → [b]НАСТРОЙКИ[/b]: разрешение отрисовки Minecraft (по умолчанию 75 %: больше FPS, а пиксельные блоки выглядят так же), охотятся ли мобы на вас, воюет ли ваш отряд с мобами. Применяется при следующем запуске Ready or Not.
 
+[b]Отчёты о вылетах:[/b] после игры лаунчер проверяет, не вылетали ли игра или Minecraft, и отправляет автору короткий отчёт (текст ошибки и стек вызовов, без личных данных). НАСТРОЙКИ → «Отправлять отчёты о вылетах» отключает.
+
 [size=4][b][color=#c0473a]Удаление[/color][/b][/size]
 BlockBreach → [b]УСТАНОВКА → УДАЛИТЬ[/b] (или Windows «Приложения и возможности → BlockBreach»). Всё убирается, сохранённые файлы возвращаются, профиль Minecraft удаляется; ваш мир Minecraft остаётся, если вы попросите.
 
@@ -151,7 +155,7 @@ BlockBreach → [b]УСТАНОВКА → УДАЛИТЬ[/b] (или Windows «�
 [spoiler=Polski]
 [b]Minecraft Java działa obok Ready or Not, a jego bloki, moby i wybuchy pojawiają się w obrazie Ready or Not[/b] — na właściwej głębokości, pod interfejsem, z oświetleniem dopasowanym do sceny. Buduj osłony w środku szturmu, poszczuj podejrzanych zombie, wysadź ścianę TNT.
 
-[b]Pobieranie:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]Releases[/url] → [font=Courier New]BlockBreach-1.0.0.zip[/font] → uruchom [font=Courier New]BlockBreach.exe[/font].
+[b]Pobieranie:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]Releases[/url] → [font=Courier New]BlockBreach-1.0.1.zip[/font] → uruchom [font=Courier New]BlockBreach.exe[/font].
 
 [size=4][b][color=#c0473a]Co robi[/color][/b][/size]
 [list]
@@ -197,6 +201,8 @@ Pasek: jajo zombie, diamentowy miecz, kusza (+ fajerwerki w drugiej ręce), łuk
 
 [size=4][b][color=#c0473a]Ustawienia[/color][/b][/size]
 BlockBreach → [b]SETTINGS[/b]: rozdzielczość renderowania Minecrafta (domyślnie 75 %: więcej FPS, a pikselowe bloki wyglądają tak samo), czy moby na Ciebie polują, czy Twój oddział walczy z mobami. Stosowane przy następnym uruchomieniu Ready or Not.
+
+[b]Raporty awarii:[/b] po grze launcher sprawdza, czy gra albo Minecraft się nie wysypały, i wysyła autorowi krótki raport (treść błędu i stos wywołań, bez danych osobowych). USTAWIENIA → „Send crash reports” wyłącza.
 
 [size=4][b][color=#c0473a]Odinstalowanie[/color][/b][/size]
 BlockBreach → [b]INSTALL → UNINSTALL[/b] (lub Windows [i]Aplikacje i funkcje → BlockBreach[/i]). Wszystko znika, pliki z kopii zapasowej wracają, profil Minecrafta jest usuwany; Twój świat Minecrafta zostaje, jeśli o to poprosisz.

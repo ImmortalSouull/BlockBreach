@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 — 2026-11-30
+- New: crash reports. After you play, the launcher checks whether Ready or Not or Minecraft crashed and sends the author
+  a short report (error text and call stack, no personal data). SETTINGS → "Send crash reports" turns it off.
+- New license: all rights reserved, downloads only from GitHub and Nexus Mods. The in-game part is the same as 1.0.0.
+
 ## 1.0.0 — first release
 - Minecraft Java composited into Ready or Not (DirectX 11): depth-correct, under the HUD, lighting and haze matched,
   re-projected to Ready or Not's newest camera.

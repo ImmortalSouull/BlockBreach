@@ -14,7 +14,7 @@
 właściwej głębokości, pod interfejsem, z oświetleniem dopasowanym do sceny. Buduj osłony w środku szturmu, poszczuj
 podejrzanych zombie, wysadź ścianę TNT.
 
-**Pobieranie:** [Releases](https://github.com/ImmortalSouull/BlockBreach/releases) → `BlockBreach-1.0.0.zip` →
+**Pobieranie:** [Releases](https://github.com/ImmortalSouull/BlockBreach/releases) → `BlockBreach-1.0.1.zip` →
 uruchom `BlockBreach.exe`.
 
 ## Co robi
@@ -70,6 +70,8 @@ trawy, fajerwerki.
 BlockBreach → **SETTINGS**: rozdzielczość renderowania Minecrafta (domyślnie 75 %: więcej FPS, a pikselowe bloki
 wyglądają tak samo), czy moby na Ciebie polują, czy Twój oddział walczy z mobami. Stosowane przy następnym
 uruchomieniu Ready or Not.
+
+**Raporty awarii:** po grze launcher sprawdza, czy gra albo Minecraft się nie wysypały, i wysyła autorowi krótki raport (treść błędu i stos wywołań, bez danych osobowych). USTAWIENIA → „Send crash reports” wyłącza.
 
 ## Odinstalowanie
 BlockBreach → **INSTALL → UNINSTALL** (lub Windows *Aplikacje i funkcje → BlockBreach*). Wszystko znika, pliki z kopii

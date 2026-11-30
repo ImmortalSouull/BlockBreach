@@ -1,4 +1,12 @@
-# BlockBreach — Ready or Not × Minecraft
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="BlockBreach" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/BlockBreach/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/BlockBreach?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Ready%20or%20Not%20x%20Minecraft-26262c?style=for-the-badge">
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
 
 **Download:** [Releases](https://github.com/ImmortalSouull/BlockBreach/releases) → `BlockBreach-1.0.0.zip` → run `BlockBreach.exe`.
 **English** · [Русский](README.ru.md) · [Polski](README.pl.md)

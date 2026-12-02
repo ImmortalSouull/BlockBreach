@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 — 2026-12-02
+- Fixed: Ready or Not closed at once when its Steam launch options had another graphics mode (for example `-dx12`):
+  BlockBreach starts it with DirectX 11, and the game refuses two modes. The launcher now reads those launch options and
+  tells you what to remove instead of starting a game that would close.
+- Crash reports and the launcher's log now say which Ready or Not version and which BlockBreach version were used.
+  The in-game part is the same as 1.0.1.
+
 ## 1.0.1 — 2026-11-30
 - New: crash reports. After you play, the launcher checks whether Ready or Not or Minecraft crashed and sends the author
   a short report (error text and call stack, no personal data). SETTINGS → "Send crash reports" turns it off.

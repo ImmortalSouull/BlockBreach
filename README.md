@@ -9,7 +9,7 @@
 </p>
 <!-- header:end -->
 
-**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) or [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.1.zip` → run `BlockBreach.exe`.
+**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) or [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.2.zip` → run `BlockBreach.exe`.
 **English** · [Русский](README.ru.md) · [Polski](README.pl.md)
 
 **Minecraft Java runs alongside Ready or Not, and its blocks, mobs and explosions appear inside Ready or Not's

@@ -1,4 +1,4 @@
-[b]Download:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]GitHub Releases[/url] or [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url] → [font=Courier New]BlockBreach-1.0.1.zip[/font] → run [font=Courier New]BlockBreach.exe[/font].
+[b]Download:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]GitHub Releases[/url] or [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url] → [font=Courier New]BlockBreach-1.0.2.zip[/font] → run [font=Courier New]BlockBreach.exe[/font].
 
 [b]Minecraft Java runs alongside Ready or Not, and its blocks, mobs and explosions appear inside Ready or Not's picture[/b] — at the right depth, under the HUD, lit to match the scene. Build cover in the middle of a raid, set zombies on the suspects, blow a wall with TNT.
 
@@ -77,7 +77,7 @@ BlockBreach → [b]INSTALL → UNINSTALL[/b] (or Windows [i]Apps & features → 
 [spoiler=Русский]
 [b]Minecraft Java работает рядом с Ready or Not, и его блоки, мобы и взрывы появляются прямо в кадре Ready or Not[/b] — на правильной глубине, под интерфейсом, с подстроенным под сцену светом. Стройте укрытия посреди штурма, натравливайте зомби на подозреваемых, взрывайте стену динамитом.
 
-[b]Скачать:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]Releases[/url] → [font=Courier New]BlockBreach-1.0.1.zip[/font] → запустите [font=Courier New]BlockBreach.exe[/font].
+[b]Скачать:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]Releases[/url] → [font=Courier New]BlockBreach-1.0.2.zip[/font] → запустите [font=Courier New]BlockBreach.exe[/font].
 
 [size=4][b][color=#c0473a]Возможности[/color][/b][/size]
 [list]
@@ -155,7 +155,7 @@ BlockBreach → [b]УСТАНОВКА → УДАЛИТЬ[/b] (или Windows «�
 [spoiler=Polski]
 [b]Minecraft Java działa obok Ready or Not, a jego bloki, moby i wybuchy pojawiają się w obrazie Ready or Not[/b] — na właściwej głębokości, pod interfejsem, z oświetleniem dopasowanym do sceny. Buduj osłony w środku szturmu, poszczuj podejrzanych zombie, wysadź ścianę TNT.
 
-[b]Pobieranie:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]Releases[/url] → [font=Courier New]BlockBreach-1.0.1.zip[/font] → uruchom [font=Courier New]BlockBreach.exe[/font].
+[b]Pobieranie:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]Releases[/url] → [font=Courier New]BlockBreach-1.0.2.zip[/font] → uruchom [font=Courier New]BlockBreach.exe[/font].
 
 [size=4][b][color=#c0473a]Co robi[/color][/b][/size]
 [list]

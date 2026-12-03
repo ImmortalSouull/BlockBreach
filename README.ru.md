@@ -9,7 +9,7 @@
 </p>
 <!-- header:end -->
 
-[English](README.md) · **Русский** · [Polski](README.pl.md)
+[English](README.md) · **Русский** · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
 **Minecraft Java работает рядом с Ready or Not, и его блоки, мобы и взрывы появляются прямо в кадре Ready or Not** —
 на правильной глубине, под интерфейсом, с подстроенным под сцену светом. Стройте укрытия посреди штурма, натравливайте
@@ -78,6 +78,8 @@ BlockBreach → **УСТАНОВКА → УДАЛИТЬ** (или Windows «Пр
 ## Если не работает
 - Minecraft не видно в Ready or Not: Ready or Not должна работать в **DirectX 11** (используйте «ГОТОВ» или Steam →
   *Play Ready or Not (DirectX 11)*), и Minecraft должен открыть мир до начала миссии. F5 включает картинку.
+- Если в параметрах запуска Ready or Not в Steam стоит другой графический режим (например `-dx12`), лаунчер скажет, что
+  убрать (с 1.0.2; раньше игра сразу закрывалась).
 - Журналы: `…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log`, `…\ue4ss\Mods\RoNPassthrough\history.log`,
   `…\Win64\ReShade.log`; Minecraft: `%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log`.
 - После обновления Ready or Not игра может перестать загружать UE4SS: BlockBreach → УСТАНОВКА → ПОЧИНИТЬ, и проверьте,

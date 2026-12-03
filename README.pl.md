@@ -9,7 +9,7 @@
 </p>
 <!-- header:end -->
 
-[English](README.md) · [Русский](README.ru.md) · **Polski**
+[English](README.md) · [Русский](README.ru.md) · **Polski** · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
 **Minecraft Java działa obok Ready or Not, a jego bloki, moby i wybuchy pojawiają się w obrazie Ready or Not** — na
 właściwej głębokości, pod interfejsem, z oświetleniem dopasowanym do sceny. Buduj osłony w środku szturmu, poszczuj
@@ -81,6 +81,8 @@ zapasowej wracają, profil Minecrafta jest usuwany; Twój świat Minecrafta zost
 ## Rozwiązywanie problemów
 - Nie widać Minecrafta w Ready or Not: Ready or Not musi działać w **DirectX 11** (użyj READY albo Steam → *Play Ready
   or Not (DirectX 11)*), a Minecraft musi być w swoim świecie, zanim zaczniesz misję. F5 przełącza obraz.
+- Jeśli opcje uruchamiania Ready or Not w Steamie wybierają inny tryb grafiki (np. `-dx12`), launcher powie, co usunąć
+  (od 1.0.2; wcześniej gra od razu się zamykała).
 - Logi: `…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log`, `…\ue4ss\Mods\RoNPassthrough\history.log`,
   `…\Win64\ReShade.log`; Minecraft: `%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log`.
 - Po aktualizacji Ready or Not gra może przestać ładować UE4SS: BlockBreach → INSTALL → REPAIR i sprawdź, czy jest

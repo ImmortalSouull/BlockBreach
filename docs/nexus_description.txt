@@ -55,6 +55,7 @@ BlockBreach → [b]INSTALL → UNINSTALL[/b] (or Windows [i]Apps & features → 
 [size=4][b][color=#c0473a]Troubleshooting[/color][/b][/size]
 [list]
 [*]Nothing of Minecraft in Ready or Not: Ready or Not must run in [b]DirectX 11[/b] (use READY, or Steam → *Play Ready or Not (DirectX 11)*), and Minecraft must be in its world before you start a mission. F5 toggles the picture.
+[*]If Ready or Not's Steam launch options pick another graphics mode (for example [font=Courier New]-dx12[/font]), the launcher tells you what to remove (since 1.0.2; before that the game closed at once).
 [*]Logs: [font=Courier New]…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log[/font], [font=Courier New]…\ue4ss\Mods\RoNPassthrough\history.log[/font], [font=Courier New]…\Win64\ReShade.log[/font]; Minecraft: [font=Courier New]%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log[/font].
 [*]After a Ready or Not update the game may stop loading UE4SS: run BlockBreach → INSTALL → REPAIR, and check for a BlockBreach update.
 [*]Another ReShade or UE4SS install in the same folder is backed up and replaced while BlockBreach is installed.
@@ -132,6 +133,7 @@ BlockBreach → [b]УСТАНОВКА → УДАЛИТЬ[/b] (или Windows «�
 [size=4][b][color=#c0473a]Если не работает[/color][/b][/size]
 [list]
 [*]Minecraft не видно в Ready or Not: Ready or Not должна работать в [b]DirectX 11[/b] (используйте «ГОТОВ» или Steam → [i]Play Ready or Not (DirectX 11)[/i]), и Minecraft должен открыть мир до начала миссии. F5 включает картинку.
+[*]Если в параметрах запуска Ready or Not в Steam стоит другой графический режим (например [font=Courier New]-dx12[/font]), лаунчер скажет, что убрать (с 1.0.2; раньше игра сразу закрывалась).
 [*]Журналы: [font=Courier New]…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log[/font], [font=Courier New]…\ue4ss\Mods\RoNPassthrough\history.log[/font], [font=Courier New]…\Win64\ReShade.log[/font]; Minecraft: [font=Courier New]%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log[/font].
 [*]После обновления Ready or Not игра может перестать загружать UE4SS: BlockBreach → УСТАНОВКА → ПОЧИНИТЬ, и проверьте, нет ли обновления BlockBreach.
 [*]Другая установка ReShade или UE4SS в той же папке сохраняется в резервную копию и заменяется, пока установлен BlockBreach.
@@ -210,6 +212,7 @@ BlockBreach → [b]INSTALL → UNINSTALL[/b] (lub Windows [i]Aplikacje i funkcje
 [size=4][b][color=#c0473a]Rozwiązywanie problemów[/color][/b][/size]
 [list]
 [*]Nie widać Minecrafta w Ready or Not: Ready or Not musi działać w [b]DirectX 11[/b] (użyj READY albo Steam → *Play Ready or Not (DirectX 11)*), a Minecraft musi być w swoim świecie, zanim zaczniesz misję. F5 przełącza obraz.
+[*]Jeśli opcje uruchamiania Ready or Not w Steamie wybierają inny tryb grafiki (np. [font=Courier New]-dx12[/font]), launcher powie, co usunąć (od 1.0.2; wcześniej gra od razu się zamykała).
 [*]Logi: [font=Courier New]…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log[/font], [font=Courier New]…\ue4ss\Mods\RoNPassthrough\history.log[/font], [font=Courier New]…\Win64\ReShade.log[/font]; Minecraft: [font=Courier New]%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log[/font].
 [*]Po aktualizacji Ready or Not gra może przestać ładować UE4SS: BlockBreach → INSTALL → REPAIR i sprawdź, czy jest aktualizacja BlockBreach.
 [*]Inna instalacja ReShade lub UE4SS w tym samym folderze trafia do kopii zapasowej i jest zastępowana, dopóki BlockBreach jest zainstalowany.
@@ -230,6 +233,294 @@ Tłumaczenie przygotowane przy pomocy AI.
 
 [size=4][b][color=#c0473a]Licencja[/color][/b][/size]
 © 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod [b]nie jest open source[/b]. Publikuję go tylko tutaj, na GitHubie, i na [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, autora ImmortalSouull i link do strony, z której go pobrano) oraz dodawać go do kolekcji Nexus. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/BlockBreach/blob/main/LICENSE]LICENSE[/url]; komponenty innych autorów: [url=https://github.com/ImmortalSouull/BlockBreach/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Deutsch]
+[b]Download:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]GitHub Releases[/url] oder [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url] → [font=Courier New]BlockBreach-1.0.2.zip[/font] → [font=Courier New]BlockBreach.exe[/font] starten.
+
+[b]Minecraft Java läuft neben Ready or Not, und seine Blöcke, Mobs und Explosionen erscheinen im Bild von Ready or Not[/b] — in der richtigen Tiefe, unter dem HUD, passend zur Szene beleuchtet. Bau mitten im Einsatz Deckung, hetz Zombies auf die Verdächtigen, spreng eine Wand mit TNT.
+
+[size=4][b][color=#c0473a]Was die Mod macht[/color][/b][/size]
+[list]
+[*][b]Minecraft im Bild.[/b] Die Kamera von Ready or Not steuert die von Minecraft; das Minecraft-Bild wird anhand des Tiefenpuffers eingesetzt (ReShade-Add-on), Licht und Dunst passen zur Karte.
+[*][b]Das Level von Ready or Not in Minecraft.[/b] Böden, Treppen und Wände werden unsichtbare Barrieren, damit Minecrafts Mobs jede Karte ablaufen, Treppen nehmen und durch Türen gehen.
+[*][b]Baumodus (Num 0).[/b] Maus, Mausrad und 1–9 gehen an Minecraft: Blöcke auf den Boden von Ready or Not setzen, jeden Gegenstand benutzen. [b]E[/b] öffnet Minecrafts Kreativinventar. Jeder gesetzte Block ist in Ready or Not eine feste Wand (Spieler und KI stoßen dagegen, Kugeln bleiben stecken).
+[*][b]Die beiden Spiele kämpfen.[/b] Pfeile, Schwert, TNT, Creeper und Armbrust-Feuerwerk verletzen die Leute von Ready or Not; deine Waffe tötet Minecrafts Mobs (Kopfschüsse zählen); Verdächtige und dein Trupp schießen auf Zombies; Zombies jagen Verdächtige, Polizisten und dich.
+[*][b]Jede Karte[/b] bekommt ihren eigenen Teil der Minecraft-Welt: Was du baust, bleibt auf dieser Karte.
+[/list]
+
+[size=4][b][color=#c0473a]Voraussetzungen[/color][/b][/size]
+[list]
+[*]Windows 10/11, eine Grafikkarte, die beide Spiele schafft (getestet: RTX 4050 Laptop, ~65–85 fps bei 1920×1200).
+[*][b]Ready or Not[/b] (Steam), getestet mit Build 133804. Nur Einzelspieler.
+[*][b]Minecraft: Java Edition[/b] mit dem offiziellen Minecraft Launcher (Microsoft Store / Xbox-App oder der klassische). BlockBreach nutzt Minecraft 26.3 mit Fabric Loader 0.19.5 in einem eigenen Spielordner; der Launcher lädt das Spiel beim ersten Start selbst herunter.
+[/list]
+
+[size=4][b][color=#c0473a]Installation[/color][/b][/size]
+[list=1]
+[*][b]BlockBreach.exe[/b] starten. Es findet Ready or Not (über Steam) und den Minecraft Launcher selbst.
+[*][b]DEPLOY[/b] — installiert alles (≈30 MB). Dateien, die schon im Ready-or-Not-Ordner lagen, werden gesichert.
+[*][b]READY[/b] — öffnet den Minecraft Launcher mit gewähltem Profil [i]BlockBreach[/i]: dort [b]SPIELEN[/b] drücken. Sobald Minecraft seine Welt geöffnet hat, startet BlockBreach Ready or Not mit DirectX 11 über Steam.
+[*]Eine beliebige Mission starten. Minecraft erscheint darin.
+[/list]
+
+Windows SmartScreen kann vor einem unbekannten Herausgeber warnen (die exe ist nicht signiert): *Weitere Informationen → Trotzdem ausführen*. Manche Virenscanner melden [font=Courier New]dwmapi.dll[/font] / [font=Courier New]dxgi.dll[/font] (UE4SS und ReShade laden darüber): So funktionieren beide.
+
+[size=4][b][color=#c0473a]Steuerung[/color][/b][/size]
+[list]
+[*]Taste
+[*][b]Num 0[/b] — Baumodus an/aus (Maus, Mausrad und 1–9 gehen an Minecraft)
+[*][b]LMT / RMT[/b] — Baumodus: abbauen, angreifen, Bogen schießen / Block setzen, Gegenstand benutzen
+[*][b]1–9, Mausrad[/b] — Baumodus: Hotbar-Platz
+[*][b]MMT[/b] — Baumodus: angeschauten Block wählen
+[*][b]E[/b] — Baumodus: Minecrafts Inventar (E oder Esc schließt es)
+[*][b]Feuer[/b] — Deine Waffe trifft auch Minecrafts Mobs
+[*][b]F5[/b] — Minecraft im Bild an/aus
+[*][b]F6[/b] — Boden neu ausrichten + Testblöcke vor dir
+[*][b]F7[/b] — Minecraft unter / über dem HUD zeichnen
+[/list]
+
+[size=4][b][color=#c0473a]Einstellungen[/color][/b][/size]
+BlockBreach → [b]SETTINGS[/b]: Renderauflösung von Minecraft (Standard 75 %: mehr FPS, sieht bei Pixelblöcken gleich aus), ob Mobs dich jagen, ob dein Trupp gegen Mobs kämpft. Gilt ab dem nächsten Start von Ready or Not.
+
+[b]Absturzberichte:[/b] Nach dem Spielen prüft der Launcher, ob das Spiel oder Minecraft abgestürzt ist, und sendet dem Autor einen kurzen Bericht (Fehlertext und Aufrufstapel, keine persönlichen Daten). SETTINGS → „Send crash reports“ schaltet das ab.
+
+[size=4][b][color=#c0473a]Deinstallieren[/color][/b][/size]
+BlockBreach → [b]INSTALL → UNINSTALL[/b] (oder Windows [i]Apps & Features → BlockBreach[/i]). Alles wird entfernt, gesicherte Dateien kommen zurück, das Minecraft-Profil wird gelöscht; deine Minecraft-Welt bleibt, wenn du das willst.
+
+[size=4][b][color=#c0473a]Fehlerbehebung[/color][/b][/size]
+[list]
+[*]Kein Minecraft in Ready or Not: Ready or Not muss mit [b]DirectX 11[/b] laufen (READY benutzen oder Steam → *Play Ready or Not (DirectX 11)*), und Minecraft muss in seiner Welt sein, bevor du eine Mission startest. F5 schaltet das Bild um.
+[*]Steht in den Steam-Startoptionen von Ready or Not ein anderer Grafikmodus (z. B. [font=Courier New]-dx12[/font]), sagt der Launcher dir, was du entfernen sollst (seit 1.0.2; vorher schloss sich das Spiel sofort).
+[*]Logs: [font=Courier New]…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log[/font], [font=Courier New]…\ue4ss\Mods\RoNPassthrough\history.log[/font], [font=Courier New]…\Win64\ReShade.log[/font]; Minecraft: [font=Courier New]%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log[/font].
+[*]Nach einem Ready-or-Not-Update lädt das Spiel UE4SS evtl. nicht mehr: BlockBreach → INSTALL → REPAIR und nach einem BlockBreach-Update sehen.
+[/list]
+
+[size=4][b][color=#c0473a]Mitwirkende[/color][/b][/size]
+[list]
+[*][url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url] (MIT), [url=https://reshade.me]ReShade[/url] (BSD 3-Clause) von crosire, [url=https://fabricmc.net]Fabric Loader und Fabric API[/url] (Apache 2.0), das Beispiel [i]mc-gta5-passthrough[/i] von rehan (MIT).
+[*]Schriften: Oswald, Roboto Condensed, JetBrains Mono, Press Start 2P (SIL Open Font License).
+[*]Erstellt mit Claude (Anthropic) in Claude Code. Fanprojekt, ohne Verbindung zu VOID Interactive, Mojang Studios oder Microsoft. [i]Ready or Not[/i] und [i]Minecraft[/i] sind Marken ihrer Inhaber.
+[/list]
+
+[size=4][b][color=#c0473a]Lizenz[/color][/b][/size]
+© 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist [b]nicht Open Source[/b]. Sie wird nur hier auf GitHub und auf [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url] veröffentlicht. Du darfst sie spielen, in Videos und Streams zeigen (nenne die Mod, ihren Autor ImmortalSouull und die Seite, von der du sie geladen hast, mit Link) und sie zu Nexus Collections hinzufügen. Neu-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis — Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/BlockBreach/blob/main/LICENSE]LICENSE[/url]; Teile Dritter: [url=https://github.com/ImmortalSouull/BlockBreach/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Español]
+[b]Descarga:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]GitHub Releases[/url] o [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url] → [font=Courier New]BlockBreach-1.0.2.zip[/font] → ejecuta [font=Courier New]BlockBreach.exe[/font].
+
+[b]Minecraft Java funciona junto a Ready or Not, y sus bloques, criaturas y explosiones aparecen dentro de la imagen de Ready or Not[/b] — a la profundidad correcta, bajo el HUD, iluminados como la escena. Construye coberturas en plena operación, suelta zombis sobre los sospechosos, vuela una pared con TNT.
+
+[size=4][b][color=#c0473a]Qué hace[/color][/b][/size]
+[list]
+[*][b]Minecraft en la imagen.[/b] La cámara de Ready or Not mueve la de Minecraft; la imagen de Minecraft se compone según su búfer de profundidad (complemento de ReShade), con luz y neblina como en el mapa.
+[*][b]El nivel de Ready or Not en Minecraft.[/b] Suelos, escaleras y paredes se vuelven barreras invisibles, así que las criaturas de Minecraft recorren cada mapa, suben escaleras y cruzan puertas.
+[*][b]Modo construcción (Num 0).[/b] El ratón, la rueda y 1–9 van a Minecraft: coloca bloques en el suelo de Ready or Not, usa cualquier objeto. [b]E[/b] abre el inventario creativo. Cada bloque colocado es una pared sólida en Ready or Not (jugadores e IA chocan con él, las balas se detienen).
+[*][b]Los dos juegos luchan.[/b] Flechas, espada, TNT, creepers y fuegos artificiales de ballesta hieren a la gente de Ready or Not; tu arma mata criaturas de Minecraft (los disparos a la cabeza cuentan); sospechosos y tu escuadra disparan a los zombis; los zombis cazan a sospechosos, agentes y a ti.
+[*][b]Cada mapa[/b] tiene su propia parte del mundo de Minecraft: lo que construyes se queda en ese mapa.
+[/list]
+
+[size=4][b][color=#c0473a]Requisitos[/color][/b][/size]
+[list]
+[*]Windows 10/11 y una GPU capaz de mover ambos juegos (probado: RTX 4050 portátil, ~65–85 fps a 1920×1200).
+[*][b]Ready or Not[/b] (Steam), probado con la build 133804. Solo un jugador.
+[*][b]Minecraft: Java Edition[/b] con el Minecraft Launcher oficial (Microsoft Store / app de Xbox o el clásico). BlockBreach usa Minecraft 26.3 con Fabric Loader 0.19.5 en su propia carpeta; el launcher descarga el juego en el primer inicio.
+[/list]
+
+[size=4][b][color=#c0473a]Instalación[/color][/b][/size]
+[list=1]
+[*]Ejecuta [b]BlockBreach.exe[/b]. Encuentra Ready or Not (a través de Steam) y el Minecraft Launcher solo.
+[*][b]DEPLOY[/b] — instala todo (≈30 MB). Los archivos que ya estaban en la carpeta de Ready or Not se respaldan.
+[*][b]READY[/b] — abre el Minecraft Launcher con el perfil [i]BlockBreach[/i] elegido: pulsa [b]JUGAR[/b] allí. Cuando Minecraft abra su mundo, BlockBreach inicia Ready or Not en DirectX 11 a través de Steam.
+[*]Empieza cualquier misión. Minecraft aparece en ella.
+[/list]
+
+Windows SmartScreen puede avisar de un editor desconocido (el exe no está firmado): *Más información → Ejecutar de todas formas*. Algunos antivirus marcan [font=Courier New]dwmapi.dll[/font] / [font=Courier New]dxgi.dll[/font] (UE4SS y ReShade se cargan con ellos): así funcionan ambos.
+
+[size=4][b][color=#c0473a]Controles[/color][/b][/size]
+[list]
+[*]Tecla
+[*][b]Num 0[/b] — Modo construcción sí/no (ratón, rueda y 1–9 van a Minecraft)
+[*][b]Izq. / Der.[/b] — Construcción: romper, atacar, disparar el arco / colocar bloque, usar objeto
+[*][b]1–9, rueda[/b] — Construcción: casilla de la barra
+[*][b]Botón central[/b] — Construcción: tomar el bloque que miras
+[*][b]E[/b] — Construcción: inventario de Minecraft (E o Esc lo cierra)
+[*][b]Disparar[/b] — Tu arma también alcanza a las criaturas de Minecraft
+[*][b]F5[/b] — Minecraft en la imagen sí/no
+[*][b]F6[/b] — Renivelar el suelo + bloques de prueba delante
+[*][b]F7[/b] — Dibujar Minecraft bajo / sobre el HUD
+[/list]
+
+[size=4][b][color=#c0473a]Ajustes[/color][/b][/size]
+BlockBreach → [b]SETTINGS[/b]: resolución de render de Minecraft (75 % por defecto: más FPS y se ve igual con bloques pixelados), si las criaturas te cazan, si tu escuadra lucha contra ellas. Se aplica en el siguiente inicio de Ready or Not.
+
+[b]Informes de cierres:[/b] tras jugar, el launcher comprueba si el juego o Minecraft se cerró de golpe y envía al autor un informe breve (texto del error y pila de llamadas, sin datos personales). SETTINGS → «Send crash reports» lo desactiva.
+
+[size=4][b][color=#c0473a]Desinstalar[/color][/b][/size]
+BlockBreach → [b]INSTALL → UNINSTALL[/b] (o Windows [i]Aplicaciones → BlockBreach[/i]). Se quita todo, los archivos respaldados vuelven y se borra el perfil de Minecraft; tu mundo se conserva si lo pides.
+
+[size=4][b][color=#c0473a]Solución de problemas[/color][/b][/size]
+[list]
+[*]No se ve Minecraft en Ready or Not: Ready or Not debe ir en [b]DirectX 11[/b] (usa READY, o Steam → *Play Ready or Not (DirectX 11)*), y Minecraft debe estar en su mundo antes de empezar una misión. F5 activa la imagen.
+[*]Si las opciones de lanzamiento de Ready or Not en Steam tienen otro modo gráfico (por ejemplo [font=Courier New]-dx12[/font]), el launcher te dice qué quitar (desde 1.0.2; antes el juego se cerraba al instante).
+[*]Registros: [font=Courier New]…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log[/font], [font=Courier New]…\ue4ss\Mods\RoNPassthrough\history.log[/font], [font=Courier New]…\Win64\ReShade.log[/font]; Minecraft: [font=Courier New]%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log[/font].
+[*]Tras una actualización de Ready or Not el juego puede dejar de cargar UE4SS: BlockBreach → INSTALL → REPAIR, y busca una actualización de BlockBreach.
+[/list]
+
+[size=4][b][color=#c0473a]Créditos[/color][/b][/size]
+[list]
+[*][url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url] (MIT), [url=https://reshade.me]ReShade[/url] (BSD 3-Clause) de crosire, [url=https://fabricmc.net]Fabric Loader y Fabric API[/url] (Apache 2.0), el ejemplo [i]mc-gta5-passthrough[/i] de rehan (MIT).
+[*]Fuentes: Oswald, Roboto Condensed, JetBrains Mono, Press Start 2P (SIL Open Font License).
+[*]Hecho con Claude (Anthropic) en Claude Code. Proyecto de fans, sin relación con VOID Interactive, Mojang Studios ni Microsoft. [i]Ready or Not[/i] y [i]Minecraft[/i] son marcas de sus dueños.
+[/list]
+
+[size=4][b][color=#c0473a]Licencia[/color][/b][/size]
+© 2026 ImmortalSouull. Todos los derechos reservados — este mod [b]no es de código abierto[/b]. Solo se publica aquí en GitHub y en [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (indica el mod, su autor ImmortalSouull y la página de donde lo descargaste, con enlace) y añadirlo a Nexus Collections. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: [b]immortal_souul[/b]. Condiciones completas: [url=https://github.com/ImmortalSouull/BlockBreach/blob/main/LICENSE]LICENSE[/url]; partes de terceros: [url=https://github.com/ImmortalSouull/BlockBreach/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Português (BR)]
+[b]Download:[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]GitHub Releases[/url] ou [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url] → [font=Courier New]BlockBreach-1.0.2.zip[/font] → execute [font=Courier New]BlockBreach.exe[/font].
+
+[b]O Minecraft Java roda ao lado do Ready or Not, e seus blocos, mobs e explosões aparecem dentro da imagem do Ready or Not[/b] — na profundidade certa, sob o HUD, iluminados como a cena. Construa coberturas no meio da operação, solte zumbis nos suspeitos, exploda uma parede com TNT.
+
+[size=4][b][color=#c0473a]O que faz[/color][/b][/size]
+[list]
+[*][b]Minecraft na imagem.[/b] A câmera do Ready or Not move a do Minecraft; a imagem do Minecraft é composta pelo buffer de profundidade (complemento do ReShade), com luz e névoa iguais às do mapa.
+[*][b]A fase do Ready or Not no Minecraft.[/b] Pisos, escadas e paredes viram barreiras invisíveis, então os mobs do Minecraft andam por todo mapa, sobem escadas e passam por portas.
+[*][b]Modo construção (Num 0).[/b] Mouse, roda e 1–9 vão para o Minecraft: coloque blocos no chão do Ready or Not, use qualquer item. [b]E[/b] abre o inventário criativo. Cada bloco colocado é uma parede sólida no Ready or Not (jogadores e IA batem nele, as balas param).
+[*][b]Os dois jogos lutam.[/b] Flechas, espada, TNT, creepers e fogos de besta ferem o pessoal do Ready or Not; sua arma mata mobs do Minecraft (tiros na cabeça contam); suspeitos e seu esquadrão atiram nos zumbis; zumbis caçam suspeitos, policiais e você.
+[*][b]Cada mapa[/b] ganha sua própria parte do mundo do Minecraft: o que você constrói fica naquele mapa.
+[/list]
+
+[size=4][b][color=#c0473a]Requisitos[/color][/b][/size]
+[list]
+[*]Windows 10/11 e uma GPU que rode os dois jogos (testado: RTX 4050 notebook, ~65–85 fps em 1920×1200).
+[*][b]Ready or Not[/b] (Steam), testado na build 133804. Só um jogador.
+[*][b]Minecraft: Java Edition[/b] com o Minecraft Launcher oficial (Microsoft Store / app Xbox ou o clássico). O BlockBreach usa Minecraft 26.3 com Fabric Loader 0.19.5 numa pasta própria; o launcher baixa o jogo no primeiro início.
+[/list]
+
+[size=4][b][color=#c0473a]Instalação[/color][/b][/size]
+[list=1]
+[*]Execute o [b]BlockBreach.exe[/b]. Ele encontra o Ready or Not (pela Steam) e o Minecraft Launcher sozinho.
+[*][b]DEPLOY[/b] — instala tudo (≈30 MB). Arquivos que já estavam na pasta do Ready or Not ganham backup.
+[*][b]READY[/b] — abre o Minecraft Launcher com o perfil [i]BlockBreach[/i] escolhido: aperte [b]JOGAR[/b] ali. Quando o Minecraft abrir o mundo, o BlockBreach inicia o Ready or Not em DirectX 11 pela Steam.
+[*]Comece qualquer missão. O Minecraft aparece nela.
+[/list]
+
+O Windows SmartScreen pode avisar sobre editor desconhecido (o exe não é assinado): *Mais informações → Executar assim mesmo*. Alguns antivírus marcam [font=Courier New]dwmapi.dll[/font] / [font=Courier New]dxgi.dll[/font] (o UE4SS e o ReShade carregam por eles): é assim que funcionam.
+
+[size=4][b][color=#c0473a]Controles[/color][/b][/size]
+[list]
+[*]Tecla
+[*][b]Num 0[/b] — Modo construção liga/desliga (mouse, roda e 1–9 vão para o Minecraft)
+[*][b]Esq. / Dir.[/b] — Construção: quebrar, atacar, atirar com o arco / colocar bloco, usar item
+[*][b]1–9, roda[/b] — Construção: espaço da barra
+[*][b]Botão do meio[/b] — Construção: pegar o bloco para onde olha
+[*][b]E[/b] — Construção: inventário do Minecraft (E ou Esc fecha)
+[*][b]Atirar[/b] — Sua arma também acerta os mobs do Minecraft
+[*][b]F5[/b] — Minecraft na imagem liga/desliga
+[*][b]F6[/b] — Renivelar o chão + blocos de teste à frente
+[*][b]F7[/b] — Desenhar o Minecraft sob / sobre o HUD
+[/list]
+
+[size=4][b][color=#c0473a]Configurações[/color][/b][/size]
+BlockBreach → [b]SETTINGS[/b]: resolução de renderização do Minecraft (75% por padrão: mais FPS, igual com blocos pixelados), se os mobs caçam você, se seu esquadrão luta contra mobs. Vale no próximo início do Ready or Not.
+
+[b]Relatórios de travamentos:[/b] depois de jogar, o launcher verifica se o jogo ou o Minecraft travou e envia ao autor um relatório curto (texto do erro e pilha de chamadas, sem dados pessoais). SETTINGS → "Send crash reports" desliga.
+
+[size=4][b][color=#c0473a]Desinstalar[/color][/b][/size]
+BlockBreach → [b]INSTALL → UNINSTALL[/b] (ou Windows [i]Aplicativos → BlockBreach[/i]). Tudo sai, os arquivos com backup voltam e o perfil do Minecraft é removido; seu mundo fica, se você pedir.
+
+[size=4][b][color=#c0473a]Solução de problemas[/color][/b][/size]
+[list]
+[*]Nada do Minecraft no Ready or Not: o Ready or Not precisa rodar em [b]DirectX 11[/b] (use READY ou Steam → *Play Ready or Not (DirectX 11)*), e o Minecraft precisa estar no mundo antes de começar uma missão. F5 liga a imagem.
+[*]Se as opções de inicialização do Ready or Not na Steam tiverem outro modo gráfico (por exemplo [font=Courier New]-dx12[/font]), o launcher diz o que remover (desde a 1.0.2; antes o jogo fechava na hora).
+[*]Logs: [font=Courier New]…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log[/font], [font=Courier New]…\ue4ss\Mods\RoNPassthrough\history.log[/font], [font=Courier New]…\Win64\ReShade.log[/font]; Minecraft: [font=Courier New]%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log[/font].
+[*]Depois de uma atualização do Ready or Not o jogo pode parar de carregar o UE4SS: BlockBreach → INSTALL → REPAIR e procure uma atualização do BlockBreach.
+[/list]
+
+[size=4][b][color=#c0473a]Créditos[/color][/b][/size]
+[list]
+[*][url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url] (MIT), [url=https://reshade.me]ReShade[/url] (BSD 3-Clause) de crosire, [url=https://fabricmc.net]Fabric Loader e Fabric API[/url] (Apache 2.0), o exemplo [i]mc-gta5-passthrough[/i] de rehan (MIT).
+[*]Fontes: Oswald, Roboto Condensed, JetBrains Mono, Press Start 2P (SIL Open Font License).
+[*]Feito com o Claude (Anthropic) no Claude Code. Projeto de fã, sem ligação com VOID Interactive, Mojang Studios ou Microsoft. [i]Ready or Not[/i] e [i]Minecraft[/i] são marcas de seus donos.
+[/list]
+
+[size=4][b][color=#c0473a]Licença[/color][/b][/size]
+© 2026 ImmortalSouull. Todos os direitos reservados — este mod [b]não é de código aberto[/b]. Ele só é publicado aqui no GitHub e no [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url]. Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, o autor ImmortalSouull e a página de onde baixou, com link) e adicioná-lo a Nexus Collections. Reenvios, versões modificadas, traduções e reaproveitamento do código precisam da minha permissão — Discord: [b]immortal_souul[/b]. Termos completos: [url=https://github.com/ImmortalSouull/BlockBreach/blob/main/LICENSE]LICENSE[/url]; partes de terceiros: [url=https://github.com/ImmortalSouull/BlockBreach/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=简体中文]
+[b]下载：[/b] [url=https://github.com/ImmortalSouull/BlockBreach/releases]GitHub Releases[/url] 或 [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url] → [font=Courier New]BlockBreach-1.0.2.zip[/font] → 运行 [font=Courier New]BlockBreach.exe[/font]。
+
+[b]Minecraft Java 与 Ready or Not 同时运行，它的方块、生物和爆炸会出现在 Ready or Not 的画面里[/b]——深度正确、位于 HUD 之下、光照与场景一致。在行动中途搭建掩体，放僵尸去咬嫌犯，用 TNT 炸开墙壁。
+
+[size=4][b][color=#c0473a]功能[/color][/b][/size]
+[list]
+[*][b]画面中的 Minecraft。[/b] Ready or Not 的摄像机驱动 Minecraft 的摄像机；Minecraft 的画面按深度缓冲合成进来（ReShade 插件）， 光照和雾气与地图一致。
+[*][b]Minecraft 里的 Ready or Not 关卡。[/b] 地板、楼梯和墙壁会变成看不见的屏障，让 Minecraft 的生物能走遍每张地图、上下楼梯、穿过门口。
+[*][b]建造模式（小键盘 0）。[/b] 鼠标、滚轮和 1–9 交给 Minecraft：在 Ready or Not 的地面上放置方块、使用任何物品。[b]E[/b] 打开创造模式物品栏。 每个放下的方块在 Ready or Not 中都是一面实心墙（玩家和 AI 会撞上，子弹会被挡住）。
+[*][b]两个游戏互相战斗。[/b] 箭、剑、TNT、苦力怕和弩射出的烟花会伤到 Ready or Not 的人；你的枪能击杀 Minecraft 的生物（爆头有效）； 嫌犯和你的小队会射击僵尸；僵尸会追杀嫌犯、警员和你。
+[*][b]每张地图[/b] 都有自己的一块 Minecraft 世界：你建的东西会留在那张地图上。
+[/list]
+
+[size=4][b][color=#c0473a]需求[/color][/b][/size]
+[list]
+[*]Windows 10/11，显卡能同时运行两个游戏（测试：RTX 4050 笔记本，1920×1200 下约 65–85 fps）。
+[*][b]Ready or Not[/b]（Steam），在 build 133804 上测试。仅限单人。
+[*][b]Minecraft: Java 版[/b] 及官方 Minecraft 启动器（Microsoft Store / Xbox 应用或经典版）。BlockBreach 在独立的游戏文件夹中使用 Minecraft 26.3 与 Fabric Loader 0.19.5；启动器会在首次启动时自行下载游戏。
+[/list]
+
+[size=4][b][color=#c0473a]安装[/color][/b][/size]
+[list=1]
+[*]运行 [b]BlockBreach.exe[/b]。它会自动找到 Ready or Not（通过 Steam）和 Minecraft 启动器。
+[*][b]DEPLOY[/b]——安装全部内容（约 30 MB）。Ready or Not 文件夹中原有的文件会被备份。
+[*][b]READY[/b]——打开已选中 [i]BlockBreach[/i] 配置的 Minecraft 启动器：在那里按 [b]开始游戏[/b]。Minecraft 打开世界后，BlockBreach 会通过 Steam 以 DirectX 11 启动 Ready or Not。
+[*]开始任意任务。Minecraft 会出现在其中。
+[/list]
+
+Windows SmartScreen 可能会提示未知发布者（exe 没有代码签名）：[i]更多信息 → 仍要运行[/i]。部分杀毒软件会标记 [font=Courier New]dwmapi.dll[/font] / [font=Courier New]dxgi.dll[/font] （UE4SS 和 ReShade 通过它们加载）：两者本来就是这样工作的。
+
+[size=4][b][color=#c0473a]操作[/color][/b][/size]
+[list]
+[*]按键
+[*][b]小键盘 0[/b] — 建造模式开/关（鼠标、滚轮和 1–9 交给 Minecraft）
+[*][b]左键 / 右键[/b] — 建造模式：挖掘、攻击、射箭 / 放置方块、使用物品
+[*][b]1–9、滚轮[/b] — 建造模式：快捷栏格子
+[*][b]中键[/b] — 建造模式：选取你看着的方块
+[*][b]E[/b] — 建造模式：Minecraft 物品栏（E 或 Esc 关闭）
+[*][b]开火[/b] — 你的枪也能击中 Minecraft 的生物
+[*][b]F5[/b] — 画面中的 Minecraft 开/关
+[*][b]F6[/b] — 重新校准地面 + 在面前放测试方块
+[*][b]F7[/b] — 把 Minecraft 画在 HUD 下方 / 上方
+[/list]
+
+[size=4][b][color=#c0473a]设置[/color][/b][/size]
+BlockBreach → [b]SETTINGS[/b]：Minecraft 的渲染分辨率（默认 75%：帧数更高，像素方块看起来一样）、生物是否追杀你、你的小队是否与生物战斗。 下次启动 Ready or Not 时生效。
+
+[b]崩溃报告：[/b] 游玩结束后，启动器会检查游戏或 Minecraft 是否崩溃，并给作者发送简短报告（错误文本和调用栈，不含个人数据）。 SETTINGS →“Send crash reports”可以关闭。
+
+[size=4][b][color=#c0473a]卸载[/color][/b][/size]
+BlockBreach → [b]INSTALL → UNINSTALL[/b]（或 Windows [i]应用和功能 → BlockBreach[/i]）。所有内容都会删除，备份的文件会还原， Minecraft 配置会被移除；如果你要求，你的 Minecraft 世界会保留。
+
+[size=4][b][color=#c0473a]疑难解答[/color][/b][/size]
+[list]
+[*]Ready or Not 里看不到 Minecraft：Ready or Not 必须以 [b]DirectX 11[/b] 运行（使用 READY，或 Steam → [i]Play Ready or Not (DirectX 11)[/i]）， 并且开始任务前 Minecraft 必须已进入世界。F5 切换画面。
+[*]如果 Ready or Not 的 Steam 启动选项里设置了其他图形模式（例如 [font=Courier New]-dx12[/font]），启动器会告诉你要删除什么（1.0.2 起；之前游戏会直接关闭）。
+[*]日志：[font=Courier New]…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log[/font]、[font=Courier New]…\ue4ss\Mods\RoNPassthrough\history.log[/font]、[font=Courier New]…\Win64\ReShade.log[/font]； Minecraft：[font=Courier New]%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log[/font]。
+[*]Ready or Not 更新后游戏可能不再加载 UE4SS：运行 BlockBreach → INSTALL → REPAIR，并检查 BlockBreach 是否有更新。
+[/list]
+
+[size=4][b][color=#c0473a]致谢[/color][/b][/size]
+[list]
+[*][url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url]（MIT）、crosire 的 [url=https://reshade.me]ReShade[/url]（BSD 3-Clause）、 [url=https://fabricmc.net]Fabric Loader 与 Fabric API[/url]（Apache 2.0）、rehan 的 [i]mc-gta5-passthrough[/i] 示例（MIT）。
+[*]字体：Oswald、Roboto Condensed、JetBrains Mono、Press Start 2P（SIL Open Font License）。
+[*]由 Claude（Anthropic）在 Claude Code 中制作。粉丝作品，与 VOID Interactive、Mojang Studios 或 Microsoft 无关。 [i]Ready or Not[/i] 和 [i]Minecraft[/i] 是其所有者的商标。
+[/list]
+
+[size=4][b][color=#c0473a]许可[/color][/b][/size]
+© 2026 ImmortalSouull。保留所有权利——本模组[b]不是开源的[/b]。它只发布在 GitHub 和 [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url]。你可以游玩、在视频和直播中展示（注明模组名、作者 ImmortalSouull 以及下载页面并附链接），也可以加入 Nexus Collections。重新上传、修改版本、翻译和复用代码需要我的许可——Discord：[b]immortal_souul[/b]。完整条款：[url=https://github.com/ImmortalSouull/BlockBreach/blob/main/LICENSE]LICENSE[/url]；第三方部分：[url=https://github.com/ImmortalSouull/BlockBreach/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url]。
 [/spoiler]
 
 [center][color=#9a948e]Official pages: [url=https://github.com/ImmortalSouull/BlockBreach]GitHub[/url] · [url=https://www.nexusmods.com/readyornot/mods/9486]Nexus Mods[/url] · more mods: [url=https://www.nexusmods.com/profile/ImmortalSouull/mods]ImmortalSouull[/url][/color][/center]

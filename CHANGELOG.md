@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.3 — 2026-12-06
+- Fixed: for some players Ready or Not still closed at once ("-d3d12, -d3d11, -vulkan and -opengl are mutually
+  exclusive"): Steam added the launch entry picked as the default ("Ready or Not (DirectX 12)") to BlockBreach's
+  -dx11. The launcher now starts the game's exe itself, on DirectX 11, and passes your own launch options on without
+  another graphics mode. Steam still shows you as playing; nothing to change in Steam.
+- New: when Ready or Not crashes because one of its own mods (mod.io / ~mods) was made for an older game version
+  ("Could not find SuperStruct ..."), the launcher says so after the game closes: update or turn off that mod.
+- The in-game part is the same as 1.0.1.
+
 ## 1.0.2 — 2026-12-02
 - Fixed: Ready or Not closed at once when its Steam launch options had another graphics mode (for example `-dx12`):
   BlockBreach starts it with DirectX 11, and the game refuses two modes. The launcher now reads those launch options and

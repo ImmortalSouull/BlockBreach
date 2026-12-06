@@ -11,7 +11,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · **Deutsch** · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
-**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) oder [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.2.zip` → `BlockBreach.exe` starten.
+**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) oder [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.3.zip` → `BlockBreach.exe` starten.
 
 **Minecraft Java läuft neben Ready or Not, und seine Blöcke, Mobs und Explosionen erscheinen im Bild von Ready or Not**
 — in der richtigen Tiefe, unter dem HUD, passend zur Szene beleuchtet. Bau mitten im Einsatz Deckung, hetz Zombies auf
@@ -74,8 +74,9 @@ Dateien kommen zurück, das Minecraft-Profil wird gelöscht; deine Minecraft-Wel
 ## Fehlerbehebung
 - Kein Minecraft in Ready or Not: Ready or Not muss mit **DirectX 11** laufen (READY benutzen oder Steam → *Play Ready or
   Not (DirectX 11)*), und Minecraft muss in seiner Welt sein, bevor du eine Mission startest. F5 schaltet das Bild um.
-- Steht in den Steam-Startoptionen von Ready or Not ein anderer Grafikmodus (z. B. `-dx12`), sagt der Launcher dir, was du
-  entfernen sollst (seit 1.0.2; vorher schloss sich das Spiel sofort).
+- Ein anderer Grafikmodus in den Steam-Startoptionen von Ready or Not (z. B. `-dx12`) stört nicht mehr: Seit 1.0.3
+  startet der Launcher das Spiel selbst mit DirectX 11 und gibt deine übrigen Startoptionen weiter. Stürzt Ready or Not
+  wegen eines veralteten Mods ab (mod.io / ~mods), sagt dir der Launcher das.
 - Logs: `…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log`, `…\ue4ss\Mods\RoNPassthrough\history.log`,
   `…\Win64\ReShade.log`; Minecraft: `%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log`.
 - Nach einem Ready-or-Not-Update lädt das Spiel UE4SS evtl. nicht mehr: BlockBreach → INSTALL → REPAIR und nach einem

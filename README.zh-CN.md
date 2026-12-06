@@ -11,7 +11,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · **简体中文**
 
-**下载：** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) 或 [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.2.zip` → 运行 `BlockBreach.exe`。
+**下载：** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) 或 [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.3.zip` → 运行 `BlockBreach.exe`。
 
 **Minecraft Java 与 Ready or Not 同时运行，它的方块、生物和爆炸会出现在 Ready or Not 的画面里**——深度正确、位于 HUD
 之下、光照与场景一致。在行动中途搭建掩体，放僵尸去咬嫌犯，用 TNT 炸开墙壁。
@@ -69,7 +69,7 @@ Minecraft 配置会被移除；如果你要求，你的 Minecraft 世界会保�
 ## 疑难解答
 - Ready or Not 里看不到 Minecraft：Ready or Not 必须以 **DirectX 11** 运行（使用 READY，或 Steam → *Play Ready or Not (DirectX 11)*），
   并且开始任务前 Minecraft 必须已进入世界。F5 切换画面。
-- 如果 Ready or Not 的 Steam 启动选项里设置了其他图形模式（例如 `-dx12`），启动器会告诉你要删除什么（1.0.2 起；之前游戏会直接关闭）。
+- Ready or Not 的 Steam 启动选项里的其他图形模式（例如 `-dx12`）不再有影响：从 1.0.3 起，启动器自己用 DirectX 11 启动游戏，并保留你的其他启动选项。如果 Ready or Not 因为过时的模组（mod.io / ~mods）而崩溃，启动器会告诉你。
 - 日志：`…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log`、`…\ue4ss\Mods\RoNPassthrough\history.log`、`…\Win64\ReShade.log`；
   Minecraft：`%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log`。
 - Ready or Not 更新后游戏可能不再加载 UE4SS：运行 BlockBreach → INSTALL → REPAIR，并检查 BlockBreach 是否有更新。

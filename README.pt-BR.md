@@ -11,7 +11,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Português (BR)** · [简体中文](README.zh-CN.md)
 
-**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) ou [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.2.zip` → execute `BlockBreach.exe`.
+**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) ou [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.3.zip` → execute `BlockBreach.exe`.
 
 **O Minecraft Java roda ao lado do Ready or Not, e seus blocos, mobs e explosões aparecem dentro da imagem do Ready or
 Not** — na profundidade certa, sob o HUD, iluminados como a cena. Construa coberturas no meio da operação, solte zumbis
@@ -72,8 +72,9 @@ perfil do Minecraft é removido; seu mundo fica, se você pedir.
 ## Solução de problemas
 - Nada do Minecraft no Ready or Not: o Ready or Not precisa rodar em **DirectX 11** (use READY ou Steam → *Play Ready or Not
   (DirectX 11)*), e o Minecraft precisa estar no mundo antes de começar uma missão. F5 liga a imagem.
-- Se as opções de inicialização do Ready or Not na Steam tiverem outro modo gráfico (por exemplo `-dx12`), o launcher diz o
-  que remover (desde a 1.0.2; antes o jogo fechava na hora).
+- Outro modo gráfico nas opções de inicialização do Ready or Not na Steam (por exemplo `-dx12`) não atrapalha mais:
+  desde a 1.0.3 o launcher inicia o jogo ele mesmo com DirectX 11 e repassa suas outras opções. Se o Ready or Not fechar
+  por causa de um mod desatualizado (mod.io / ~mods), o launcher avisa.
 - Logs: `…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log`, `…\ue4ss\Mods\RoNPassthrough\history.log`,
   `…\Win64\ReShade.log`; Minecraft: `%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log`.
 - Depois de uma atualização do Ready or Not o jogo pode parar de carregar o UE4SS: BlockBreach → INSTALL → REPAIR e procure

@@ -9,7 +9,7 @@
 </p>
 <!-- header:end -->
 
-**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) or [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.2.zip` → run `BlockBreach.exe`.
+**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) or [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.3.zip` → run `BlockBreach.exe`.
 **English** · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
 **Minecraft Java runs alongside Ready or Not, and its blocks, mobs and explosions appear inside Ready or Not's
@@ -77,8 +77,9 @@ files go back, the Minecraft profile is removed; your Minecraft world is kept if
 ## Troubleshooting
 - Nothing of Minecraft in Ready or Not: Ready or Not must run in **DirectX 11** (use READY, or Steam → *Play Ready or
   Not (DirectX 11)*), and Minecraft must be in its world before you start a mission. F5 toggles the picture.
-- If Ready or Not's Steam launch options pick another graphics mode (for example `-dx12`), the launcher tells you what to
-  remove (since 1.0.2; before that the game closed at once).
+- Another graphics mode in Ready or Not's Steam launch options (for example `-dx12`) no longer gets in the way: since
+  1.0.3 the launcher starts the game itself on DirectX 11 and passes your other launch options on. If Ready or Not
+  crashes on an outdated mod of its own (mod.io / ~mods), the launcher tells you.
 - Logs: `…\Ready Or Not\ReadyOrNot\Binaries\Win64\ue4ss\UE4SS.log`, `…\ue4ss\Mods\RoNPassthrough\history.log`,
   `…\Win64\ReShade.log`; Minecraft: `%LOCALAPPDATA%\BlockBreach\minecraft\logs\latest.log`.
 - After a Ready or Not update the game may stop loading UE4SS: run BlockBreach → INSTALL → REPAIR, and check for a

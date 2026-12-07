@@ -11,7 +11,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Português (BR)** · [简体中文](README.zh-CN.md)
 
-**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) ou [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.3.zip` → execute `BlockBreach.exe`.
+**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) ou [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.4.zip` → execute `BlockBreach.exe`.
 
 **O Minecraft Java roda ao lado do Ready or Not, e seus blocos, mobs e explosões aparecem dentro da imagem do Ready or
 Not** — na profundidade certa, sob o HUD, iluminados como a cena. Construa coberturas no meio da operação, solte zumbis

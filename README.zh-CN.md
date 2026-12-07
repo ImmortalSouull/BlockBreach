@@ -11,7 +11,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · **简体中文**
 
-**下载：** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) 或 [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.3.zip` → 运行 `BlockBreach.exe`。
+**下载：** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) 或 [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.4.zip` → 运行 `BlockBreach.exe`。
 
 **Minecraft Java 与 Ready or Not 同时运行，它的方块、生物和爆炸会出现在 Ready or Not 的画面里**——深度正确、位于 HUD
 之下、光照与场景一致。在行动中途搭建掩体，放僵尸去咬嫌犯，用 TNT 炸开墙壁。

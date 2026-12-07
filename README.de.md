@@ -11,7 +11,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · **Deutsch** · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
-**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) oder [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.3.zip` → `BlockBreach.exe` starten.
+**Download:** [GitHub Releases](https://github.com/ImmortalSouull/BlockBreach/releases) oder [Nexus Mods](https://www.nexusmods.com/readyornot/mods/9486) → `BlockBreach-1.0.4.zip` → `BlockBreach.exe` starten.
 
 **Minecraft Java läuft neben Ready or Not, und seine Blöcke, Mobs und Explosionen erscheinen im Bild von Ready or Not**
 — in der richtigen Tiefe, unter dem HUD, passend zur Szene beleuchtet. Bau mitten im Einsatz Deckung, hetz Zombies auf

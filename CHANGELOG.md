@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.4 — 2026-12-07
+- Better crash reports: Ready or Not's crash folders have no call stack, so the reports had nothing to go on. The
+  launcher now sends the end of the game log from the crash folder instead (the error block and what happened last;
+  lines that could hold names or accounts are left out), and an anonymous player number so crashes of one player
+  group together. Turn reports off in SETTINGS -> "Send crash reports".
+- The in-game part is the same as 1.0.1.
+
 ## 1.0.3 — 2026-12-06
 - Fixed: for some players Ready or Not still closed at once ("-d3d12, -d3d11, -vulkan and -opengl are mutually
   exclusive"): Steam added the launch entry picked as the default ("Ready or Not (DirectX 12)") to BlockBreach's

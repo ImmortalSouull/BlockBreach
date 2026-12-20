@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.5 — 2026-12-20
+- Fixed: Minecraft could freeze for a long time when a mission started or a map changed (blocks, mobs and building
+  stopped; closing it in that state ended in a "Client shutdown" crash report). When Ready or Not came back from a
+  loading screen, Minecraft's server could check every block between the old map and the new one. In a test with the
+  link to Ready or Not simulated, 1.0.4 froze for 42 seconds; 1.0.5 answered within a second on all 8 map changes.
+- The Ready or Not side and the launcher are the same as 1.0.4.
+
 ## 1.0.4 — 2026-12-07
 - Better crash reports: Ready or Not's crash folders have no call stack, so the reports had nothing to go on. The
   launcher now sends the end of the game log from the crash folder instead (the error block and what happened last;

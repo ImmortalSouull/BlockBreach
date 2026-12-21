@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.7 — 2026-12-21
+- The launcher speaks seven languages now: English, Russian, German, Spanish, Polish, Brazilian Portuguese and Simplified Chinese. It starts in the language of Windows; the switch is at the bottom left.
+- When a newer version is out, the launcher shows it next to its own version number; a click opens the download page. It asks GitHub for the version number once when it opens and sends nothing about you. `"check_updates": false` in `state.json` turns it off.
+- The CONTROLS page: the last row of hotbar names was cut off at the bottom of the window.
+- Only the launcher changed; the in-game part is the same as 1.0.5.
+
 ## 1.0.6 — 2026-12-21
 - Nothing personal in error reports any more, checked in the whole code with made-up players: names (Windows, PC, Steam, nicknames), IP addresses, Steam and other ids, mail addresses and folder paths are taken out of every text before it is sent.
 - No memory dumps are sent, and the report server no longer works out a city from the sender's address.

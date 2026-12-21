@@ -15,7 +15,7 @@
 właściwej głębokości, pod interfejsem, z oświetleniem dopasowanym do sceny. Buduj osłony w środku szturmu, poszczuj
 podejrzanych zombie, wysadź ścianę TNT.
 
-**Pobieranie:** [Releases](https://github.com/ImmortalSouull/BlockBreach/releases) → `BlockBreach-1.0.5.zip` →
+**Pobieranie:** [Releases](https://github.com/ImmortalSouull/BlockBreach/releases) → `BlockBreach-1.0.6.zip` →
 uruchom `BlockBreach.exe`.
 
 ## Co robi

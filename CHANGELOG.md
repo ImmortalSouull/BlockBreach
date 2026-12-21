@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6 — 2026-12-21
+- Nothing personal in error reports any more, checked in the whole code with made-up players: names (Windows, PC, Steam, nicknames), IP addresses, Steam and other ids, mail addresses and folder paths are taken out of every text before it is sent.
+- No memory dumps are sent, and the report server no longer works out a city from the sender's address.
+- Before this, a report on a Minecraft crash could hold player names from Minecraft's own crash text. Please update.
+- Only the launcher changed; the in-game part is the same as 1.0.5.
+
 ## 1.0.5 — 2026-12-20
 - Fixed: Minecraft could freeze for a long time when a mission started or a map changed (blocks, mobs and building
   stopped; closing it in that state ended in a "Client shutdown" crash report). When Ready or Not came back from a

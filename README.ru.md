@@ -15,7 +15,7 @@
 на правильной глубине, под интерфейсом, с подстроенным под сцену светом. Стройте укрытия посреди штурма, натравливайте
 зомби на подозреваемых, взрывайте стену динамитом.
 
-**Скачать:** [Releases](https://github.com/ImmortalSouull/BlockBreach/releases) → `BlockBreach-1.0.5.zip` → запустите
+**Скачать:** [Releases](https://github.com/ImmortalSouull/BlockBreach/releases) → `BlockBreach-1.0.6.zip` → запустите
 `BlockBreach.exe`.
 
 ## Возможности
